@@ -20,7 +20,7 @@
 ### Game Design
 
 #### Objective
-The goal of the game is to use 5 different colored blocks to win over the board.
+The goal of the game is to use 5 different colored blocks to win over the board. Each colored block represents one of 5 elements (Earth, Wind, Fire, Water, Life).  Each element type destroys another specific block (a 5 item version of "rock-paper-scissors").  The player wins the board by clearing enough blocks to reach a high enough score.
 
 #### Gameplay Mechanics
 The board consists of a 2D 8x8 grid where isometric blocks can be played.  On the outer edges of all four sides of the grid is a staging area where random colored blocks appear. The player swipes in four different directions (at all diagonals) to add blocks into the board.  All blocks currently on the board move one square in the direction of each swipe as well. Each of the 5 blocks corresponds with different elements that all either win or fail when played into each other (5 element version of rock paper scissors).  
@@ -93,6 +93,7 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
+* Playtest with mechanics
 * Create win & fail conditions/scoring mechanics
 * **Playable MVP**
 
@@ -101,6 +102,8 @@ _finishing a playable build_
 * Add animations
 
 #### Week 4
+* Playtest build
+* Iterate on positive feedback
 * Add save states
 * Add Title Screen
 * Add tutorial level
