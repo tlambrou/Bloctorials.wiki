@@ -38,7 +38,7 @@ Blocks of 5 different colors are generated at random on the four edges of the ga
 * Main Menu
 * Tutorial
 * Gameboard
-* Hiscores
+* Highscores
 * Leaderboard
 * Achievements
 
@@ -48,9 +48,9 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 #### Classes/SKS
 * Classes
   * Blocks
-  ** Needs to define block types, different states/potential uses, and behaviors when interacting with other blocks.
+       * Needs to define block types, different states/potential uses, and behaviors when interacting with other blocks.
   * Grid
-  ** Needs to create the grid and create an object of type "Blocks" at each space on the grid.
+       * Needs to create the grid and create an object of type "Blocks" at each space on the grid.
 * SKS
   * Grid
   * Block
@@ -73,7 +73,7 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 * Add tutorial level
 * Add Highscores
 * Add social features
-** Add Leaderboards
+    * Add Leaderboards
 * Add achievements
 
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
