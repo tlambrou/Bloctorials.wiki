@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of the game is to use 5 different colored blocks to win over the board.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+The board consists of a 2D 8x8 grid where isometric blocks can be played.  On the outer edges of all four sides of the grid is a staging area where random colored blocks appear. The player swipes in four different directions (at all diagonals) to add blocks into the board.  All blocks currently on the board move one square in the direction of each swipe as well. Each of the 5 blocks corresponds with different elements that all either win or fail when played into each other (5 element version of rock paper scissors).  
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+Blocks of 5 different colors are generated at random on the four edges of the game board.  Blocks enter the game board by the 
 
 [Back to top ^](#)
 
@@ -35,22 +35,47 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Main Menu
+* Tutorial
+* Gameboard
+* Hiscores
+* Leaderboard
+* Achievements
 
 #### Controls/Input
-[describe the control scheme used in the game]
+The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions) to play blocks
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  * Blocks
+  ** Needs to define block types, different states/potential uses, and behaviors when interacting with other blocks.
+  * Grid
+  ** Needs to create the grid and create an object of type "Blocks" at each space on the grid.
 * SKS
-  * [list SKS files you will need to create]
+  * Grid
+  * Block
+  * Title Screen
+  * HiScores
+  * Leaderboard
+  * Achievements
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
+* Build the Grid
+* Create the Block Objects
+* Add touch and movement mechanics
+* Add animations
+* Create win & fail conditions/scoring mechanics
+* Add save states
+* Add tutorial level
+* Add Highscores
+* Add social features
+** Add Leaderboards
+* Add achievements
+
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
