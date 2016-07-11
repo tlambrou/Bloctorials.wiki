@@ -67,10 +67,13 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 * Build the Grid
 * Create the Block Objects
 * Add touch and movement mechanics
+* Rotate the Grid to be isoblock diamond
 * Add animations
 * Create win & fail conditions/scoring mechanics
 * Add save states
+* Add Title Screen
 * Add tutorial level
+* Add Sound Effects/Music
 * Add Highscores
 * Add social features
     * Add Leaderboards
@@ -80,24 +83,35 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Build the Grid
+* Create the Block Objects
+* Build staging area
+* Add Block Spawning
+* Add touch and movement mechanics
+* **Core Mechanics Complete**
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Create win & fail conditions/scoring mechanics
+* **Playable MVP**
 
 #### Week 3
-* [goals for the week]
+* Rotate the Grid to be isoblock diamond
+* Add animations
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* Add save states
+* Add Title Screen
+* Add tutorial level
+* Add Sound Effects/Music
+* Add Highscores
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
-
-#### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Add social features
+    * Add Leaderboards
+* Add achievements
+[demo day on Saturday!]
 
 [Back to top ^](#)
