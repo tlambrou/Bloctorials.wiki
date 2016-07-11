@@ -83,6 +83,7 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 
 #### Week 1
 _planing your game_
+* Finish GDD
 * Build the Grid
 * Create the Block Objects
 * Build staging area
