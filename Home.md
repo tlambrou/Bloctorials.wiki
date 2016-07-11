@@ -26,7 +26,7 @@ The goal of the game is to use 5 different colored blocks to win over the board.
 The board consists of a 2D 8x8 grid where isometric blocks can be played.  On the outer edges of all four sides of the grid is a staging area where random colored blocks appear. The player swipes in four different directions (at all diagonals) to add blocks into the board.  All blocks currently on the board move one square in the direction of each swipe as well. Each of the 5 blocks corresponds with different elements that all either win or fail when played into each other (5 element version of rock paper scissors).  
 
 #### Level Design
-Blocks of 5 different colors are generated at random on the four edges of the game board.  Blocks enter the game board by the 
+No levels.  Just one gameboard with randomly generated blocks.
 
 [Back to top ^](#)
 
