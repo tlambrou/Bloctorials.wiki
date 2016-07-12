@@ -65,26 +65,14 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 ---
 
 ### MVP Milestones
-* Build the Grid
-* Create the Block Objects
-* Add touch and movement mechanics
-* Rotate the Grid to be isoblock diamond
-* Add animations
-* Create win & fail conditions/scoring mechanics
-* Add save states
-* Add Title Screen
-* Add tutorial level
-* Add Sound Effects/Music
-* Add Highscores
-* Add social features
-    * Add Leaderboards
-* Add achievements
+
 
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
 _planing your game_
-* Finish GDD
+~~* Finish GDD~~
+     ~~* Add Gameplay Mockup to GDD~~
 * Build the Grid
 * Create the Block Objects
 * Build staging area
