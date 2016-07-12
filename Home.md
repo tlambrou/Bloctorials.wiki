@@ -18,6 +18,8 @@
 
 ### Game Design
 
+![Gameplay Mockup](http://i.imgur.com/OqD7VFG.png)
+
 #### Objective
 The goal of the game is to use 5 different colored blocks to win over the board. Each colored block represents one of 5 elements (Earth, Wind, Fire, Water, Life).  Each element type destroys another specific block (a 5 item version of "rock-paper-scissors").  The player wins the board by clearing enough blocks to reach a high enough score.
 
