@@ -73,11 +73,17 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
 _planing your game_
 * ~~Finish GDD~~
      * ~~Add Gameplay Mockup to GDD~~
-* Build the Grid
-* Create the Block Objects
-* Build staging area
-* Add Block Spawning
+* ~~Build the Grid~~
+* ~~Create the Block Objects~~
+* ~~Build staging area~~
+* ~~Add Block Spawning~~
 * Add touch and movement mechanics
+    * ~~Copy values from each row into eachother (including from the respective stage), reset the stage, and add a new block to the stage~~
+    * Create conditionals for changing the state
+        * Blocks at the end of the game board do not change
+        * Rock, Paper, Scissors
+    * Replicate swipe function to all swipe directions
+
 * **Core Mechanics Complete**
 
 #### Week 2
