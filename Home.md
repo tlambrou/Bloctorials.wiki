@@ -84,6 +84,7 @@ _planing your game_
         * ~~Rock, Paper, Scissors~~
         * Add rules for collection against same block
     * ~~Replicate swipe function to all swipe directions~~
+    * Make swipe function to make code more modular
 
 * **Core Mechanics Complete**
 
