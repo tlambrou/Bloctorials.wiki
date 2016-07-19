@@ -56,7 +56,7 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
   * Grid
   * Block
   * Title Screen
-  * HiScores
+  * HighScores
   * Leaderboard
   * Achievements
 
