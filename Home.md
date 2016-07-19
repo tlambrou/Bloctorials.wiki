@@ -82,15 +82,18 @@ _planing your game_
     * ~~Create conditionals for changing the state~~
         * ~~Blocks at the end of the game board do not change~~
         * ~~Rock, Paper, Scissors~~
-        * Add rules for collection against same block
+        * ~~Add rules for collection against same block~~
     * ~~Replicate swipe function to all swipe directions~~
-    * Make swipe function to make code more modular
+    * ~~Make swipe function to make code more modular~~
 
-* **Core Mechanics Complete**
+* **~~Core Mechanics Complete~~**
 
 #### Week 2
 _finishing a playable build_
 * Playtest with mechanics
+* Add visual feedback
+    * Add threat indicators
+    * Add kill animations
 * Create win & fail conditions/scoring mechanics
 * **Playable MVP**
 
