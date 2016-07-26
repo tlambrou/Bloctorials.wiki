@@ -96,6 +96,8 @@ _finishing a playable build_
 * Create win & fail conditions/scoring mechanics
     * Add constructive rules instead of destructive
     * Add scoring mechanism.  
+        * Add Score
+        * Add Multiplier Rules
         * ~~Add Stacking and Labels~~
 * Playtest with mechanics
 * **Playable MVP**
