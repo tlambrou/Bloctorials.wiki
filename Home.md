@@ -90,19 +90,19 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
-* Add visual feedback
-    * Add threat indicators
+* ~~Add visual feedback~~
     * ~~Add kill animations~~
+* ~~Playtest with mechanics~~
+* **Playable MVP**
+
+#### Week 3
 * Create win & fail conditions/scoring mechanics
     * Add constructive rules instead of destructive
     * Add scoring mechanism.  
         * Add Score
         * Add Multiplier Rules
         * ~~Add Stacking and Labels~~
-* Playtest with mechanics
-* **Playable MVP**
 
-#### Week 3
 * Rotate the Grid to be isoblock diamond
 * Add animations
 
