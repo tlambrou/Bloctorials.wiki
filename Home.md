@@ -3,6 +3,7 @@
     * [Objective](#objective)
     * [Gameplay Mechanics](#gameplay-mechanics)
     * [Level Design](#level-design)
+    * [Modes](#modes)
   * [Technical](#technical)
     * [Scenes](#scenes)
     * [Controls/Input](#controlsinput)
@@ -21,13 +22,22 @@
 ![Gameplay Mockup](http://i.imgur.com/OqD7VFG.png)
 
 #### Objective
-The goal of the game is to use 5 different colored blocks to win over the board. The player wins the board by clearing enough blocks to reach a high enough score.
+Players swipe different colored blocks into each other to gain multiplier blocks that can then be cleared by aligning an entire row and/or column as the same color. The player wins the board by clearing enough blocks to reach a high enough score.
 
 #### Gameplay Mechanics
-The board consists of a 2D 8x8 grid where isometric blocks can be played.  On the outer edges of all four sides of the grid is a staging area where random colored blocks appear. The player swipes in four different directions (at all diagonals) to add blocks into the board.  All blocks currently on the board move one square in the direction of each swipe as well. Each of the 5 blocks corresponds with different elements that all either win or fail when played into each other .  
+The board consists of a 2D 8x8 grid where blocks can be played.  On the outer edges of all four sides of the grid is a staging area where random colored blocks appear. The player swipes in four different directions  to add blocks into the board.  All blocks currently on the board move one square in the direction of each swipe as well. Each of the 5 blocks corresponds with different elements that all either win or fail when played into each other .  
 
 #### Level Design
-No levels.  Just one gameboard with randomly generated blocks.
+Difficulty increases as the player's score increases according to a 3 properties
+    * The number of differing colored blocks in play
+    * The number of random blocks spawning in the staging areas
+    * The size of the grid
+
+#### Modes
+There are three modes a player can play.
+    * Mortality - Where players play for the highest score until they reach a game over state
+    * Timed - Where players race to achieve the highest score in under 1 minute
+    * Moves - Where players race to achieve the highest score in under 100 swipes
 
 [Back to top ^](#)
 
@@ -41,7 +51,6 @@ No levels.  Just one gameboard with randomly generated blocks.
 * Gameboard
 * Highscores
 * Leaderboard
-* Achievements
 
 #### Controls/Input
 The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions) to play blocks
@@ -93,18 +102,16 @@ _finishing a playable build_
 * ~~Add visual feedback~~
     * ~~Add kill animations~~
 * ~~Playtest with mechanics~~
-* **Playable MVP**
+* ~~**Playable MVP**~~
 
 #### Week 3
-* Create win & fail conditions/scoring mechanics
-    * Add constructive rules instead of destructive
-    * Add scoring mechanism.  
-        * Add Score
-        * Add Multiplier Rules
+* ~~Create win & fail conditions/scoring mechanics~~
+    * ~~Add constructive rules instead of destructive~~
+    * ~~Add scoring mechanism.~~  
+        * ~~Add Score~~
+        * ~~Add Multiplier Rules~~
         * ~~Add Stacking and Labels~~
-
-* Rotate the Grid to be isoblock diamond
-* Add animations
+* ~~Add animations~~
 
 #### Week 4
 * Playtest build
