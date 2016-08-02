@@ -29,12 +29,14 @@ The board consists of a 2D 8x8 grid where blocks can be played.  On the outer ed
 
 #### Level Design
 Difficulty increases as the player's score increases according to a 3 properties
+
      * The number of differing colored blocks in play
      * The number of random blocks spawning in the staging areas
      * The size of the grid
 
 #### Modes
 There are three modes a player can play.
+
      * Mortality - Where players play for the highest score until they reach a game over state
      * Timed - Where players race to achieve the highest score in under 1 minute
      * Moves - Where players race to achieve the highest score in under 100 swipes
@@ -67,7 +69,6 @@ The player will swipe in 1 of 4 cardinal directions (or InterCardinal directions
   * Title Screen
   * HighScores
   * Leaderboard
-  * Achievements
 
 [Back to top ^](#)
 
@@ -112,22 +113,38 @@ _finishing a playable build_
         * ~~Add Multiplier Rules~~
         * ~~Add Stacking and Labels~~
 * ~~Add animations~~
+* ~~Playtest build~~
+* ~~Iterate on positive feedback~~
 
 #### Week 4
-* Playtest build
-* Iterate on positive feedback
-* Add save states
+* ~~Add Future Swipe Check Function (Determining Game States, tutorial cues, and indicators)~~
+
 * Add Title Screen
-* Add tutorial level
-* Add Sound Effects/Music
-* Add Highscores
+* Add tutorial level/cues
+* ~~Add Sound Effects/Music~~
+    * Create soundeffect delays so that multiple sounds playing are distinct
+    * Change combine sound effect
+    * Add randomized swipe sound effect
+* ~~Add Highscores~~
+* Add save states
+* Add Difficulty Settings
+    * Add functionality to increment # of colors introduced
+    * Add functionality to increment the number of blocks spawned in the staging areas
+    * Allow user ability to pick 2 or 3 different sized gameboards
+* Animations
+    * Add multiplier animations
+    * Add slide animations upon user touch/move
+    * Add indicators to show potential next move collisions
+* Modes
+    * Add Timer Mode
+    * Add Moves Mode
+
 
 #### Week 5
 _starting the polish_
 _submitting to the App Store_
 * Add social features
     * Add Leaderboards
-* Add achievements
 [demo day on Saturday!]
 
 [Back to top ^](#)
