@@ -143,6 +143,9 @@ _finishing a playable build_
 #### Week 5
 _starting the polish_
 _submitting to the App Store_
+* Pick Game Name
+* Create AppIcon
+* Create LaunchScreen
 * Add social features
     * Add Leaderboards
 [demo day on Saturday!]
