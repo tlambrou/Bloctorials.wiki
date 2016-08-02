@@ -148,6 +148,6 @@ _submitting to the App Store_
 * Create LaunchScreen
 * Add social features
     * Add Leaderboards
-[demo day on Saturday!]
+[demo day on Friday!]
 
 [Back to top ^](#)
