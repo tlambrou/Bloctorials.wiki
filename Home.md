@@ -29,15 +29,15 @@ The board consists of a 2D 8x8 grid where blocks can be played.  On the outer ed
 
 #### Level Design
 Difficulty increases as the player's score increases according to a 3 properties
-    * The number of differing colored blocks in play
-    * The number of random blocks spawning in the staging areas
-    * The size of the grid
+     * The number of differing colored blocks in play
+     * The number of random blocks spawning in the staging areas
+     * The size of the grid
 
 #### Modes
 There are three modes a player can play.
-    * Mortality - Where players play for the highest score until they reach a game over state
-    * Timed - Where players race to achieve the highest score in under 1 minute
-    * Moves - Where players race to achieve the highest score in under 100 swipes
+     * Mortality - Where players play for the highest score until they reach a game over state
+     * Timed - Where players race to achieve the highest score in under 1 minute
+     * Moves - Where players race to achieve the highest score in under 100 swipes
 
 [Back to top ^](#)
 
