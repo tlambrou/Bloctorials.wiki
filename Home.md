@@ -119,17 +119,17 @@ _finishing a playable build_
 #### Week 4
 * ~~Add Future Swipe Check Function (Determining Game States, tutorial cues, and indicators)~~
 
-* Add Title Screen
+* ~~Add Title Screen~~
 * Add tutorial level/cues
 * ~~Add Sound Effects/Music~~
     * Create soundeffect delays so that multiple sounds playing are distinct
     * Change combine sound effect
-    * Add randomized swipe sound effect
+    * ~~Add randomized swipe sound effect~~
 * ~~Add Highscores~~
 * Add save states
-* Add Difficulty Settings
-    * Add functionality to increment # of colors introduced
-    * Add functionality to increment the number of blocks spawned in the staging areas
+* ~~Add Difficulty Settings~~
+    * ~~Add functionality to increment # of colors introduced~~
+    * ~~Add functionality to increment the number of blocks spawned in the staging areas~~
     * Allow user ability to pick 2 or 3 different sized gameboards
 * Animations
     * Add multiplier animations
@@ -143,9 +143,9 @@ _finishing a playable build_
 #### Week 5
 _starting the polish_
 _submitting to the App Store_
-* Pick Game Name
-* Create AppIcon
-* Create LaunchScreen
+* ~~Pick Game Name~~
+* ~~Create AppIcon~~
+* ~~Create LaunchScreen~~
 * Add social features
     * Add Leaderboards
 [demo day on Friday!]
